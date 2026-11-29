@@ -49,3 +49,6 @@
 - pattern: ^.*$
   replacement: "3"
   only: [品]
+- pattern: ^.*$
+  replacement: 氵
+  only: [沒, 没]
