@@ -1474,6 +1474,8 @@
   replacement: 䒑大
 
 # 一換一
+- pattern: 氵
+  replacement: 水
 - pattern: 丷
   replacement: 八
 - pattern: 凢
