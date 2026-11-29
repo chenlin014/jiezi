@@ -50,9 +50,6 @@
   replacement: 业㡀
 - pattern: 㡀
   replacement: 敝
-- pattern: ^.*$
-  replacement: "3"
-  only: [品]
 - pattern: 三（(.)）
   replacement: \g<1>3
 - pattern: 爽
@@ -170,10 +167,6 @@
   replacement: 毌貝
 - pattern: 毌
   replacement: 串
-- pattern: 發
-  replacement: 癶
-- pattern: 发
-  replacement: 癶
 - pattern: 兪
   replacement: 俞
 - pattern: 鄉
@@ -251,10 +244,6 @@
   only: [県]
 - pattern: 与
   replacement: 與
-- pattern: 興
-  replacement: 𦥑
-- pattern: 兴
-  replacement: 𦥑
 - pattern: 员
   replacement: 員
 - pattern: 丧
@@ -267,9 +256,6 @@
 - pattern: 氶
   replacement: 丞
   only: [氶]
-- pattern: 承
-  replacement: 扌
-  only: [承]
 - pattern: 佥
   replacement: 僉
 - pattern: 㑒
@@ -284,8 +270,6 @@
   replacement: 聿
 - pattern: 𠀐
   replacement: 臾
-- pattern: 命
-  replacement: 亼
 - pattern: 㞑
   replacement: 尾
 - pattern: 舎
@@ -312,8 +296,6 @@
   replacement: 肅
 - pattern: 教
   replacement: 𦥯
-- pattern: 着
-  replacement: 䒑
 - pattern: 包
   replacement: 勹
 - pattern: 奥
@@ -330,9 +312,6 @@
   replacement: 奐
 - pattern: 乑
   replacement: 众
-- pattern: ^.*$
-  replacement: 㗊
-  only: [器]
 - pattern: 乐
   replacement: 樂
 - pattern: 楽
@@ -345,42 +324,15 @@
   replacement: 賣
 - pattern: 売
   replacement: 賣
-- pattern: 芈
-  replacement: 卝
 - pattern: ^.*$
   replacement: 冫
   only: [冰]
 - pattern: 氷
   replacement: 冫
 - pattern: ^.*$
-  replacement: 疒
-  only: [病]
-- pattern: ^.*$
   replacement: 𢼸
   only: [微]
-- pattern: ^.*$
-  replacement: 彑
-  only: [彙]
-- pattern: ^.*$
-  replacement: 雈
-  only: [旧, 舊]
-- pattern: ^.*$
-  replacement: 辵
-  only: [進, 进]
-- pattern: ^.*$
-  replacement: 𠂇
-  only: [有]
-- pattern: ^.*$
-  replacement: 儿
-  only: [兒]
 - pattern: 兜
   replacement: 𠂊
-- pattern: ^.*$
-  replacement: 廾
-  only: [弃, 棄]
-- pattern: 卻
-  replacement: 卩
-- pattern: 却
-  replacement: 卩
 - pattern: 一中冖
   replacement: 囊

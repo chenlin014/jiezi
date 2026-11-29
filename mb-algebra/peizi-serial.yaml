@@ -1,0 +1,51 @@
+# 可組字
+- pattern: ^.*$
+  replacement: 㗊
+  only: [器]
+- pattern: 命
+  replacement: 亼
+- pattern: ^.*$
+  replacement: 𠂇
+  only: [有]
+- pattern: ^.*$
+  replacement: 廾
+  only: [弃, 棄]
+- pattern: 承
+  replacement: 扌
+  only: [承]
+- pattern: 芈
+  replacement: 卝
+- pattern: ^.*$
+  replacement: 彑
+  only: [彙]
+- pattern: 興
+  replacement: 𦥑
+- pattern: 兴
+  replacement: 𦥑
+- pattern: 發
+  replacement: 癶
+- pattern: 发
+  replacement: 癶
+- pattern: 着
+  replacement: 䒑
+- pattern: 卻
+  replacement: 卩
+- pattern: 却
+  replacement: 卩
+
+# 不可組字
+- pattern: ^.*$
+  replacement: 儿
+  only: [兒]
+- pattern: ^.*$
+  replacement: 辵
+  only: [進, 进]
+- pattern: ^.*$
+  replacement: 疒
+  only: [病]
+- pattern: ^.*$
+  replacement: 雈
+  only: [旧, 舊]
+- pattern: ^.*$
+  replacement: "3"
+  only: [品]
