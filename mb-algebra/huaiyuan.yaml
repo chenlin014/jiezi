@@ -1616,3 +1616,5 @@
   replacement: 从
 - pattern: 匆
   replacement: 囪
+- pattern: 〢
+  replacement: 二
