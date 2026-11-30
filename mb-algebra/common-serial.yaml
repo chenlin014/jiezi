@@ -338,3 +338,5 @@
   replacement: 𠂊
 - pattern: 一中冖
   replacement: 囊
+- pattern: 㓁
+  replacement: 网
