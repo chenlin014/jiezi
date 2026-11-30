@@ -400,10 +400,6 @@
   replacement: 臼
 - pattern: 𨹺
   replacement: 阜
-- pattern: 𣎆（(貝|贝)）
-  replacement: 贏
-- pattern: 𣎆（(.+)）
-  replacement: 贏\1
 - pattern: 𨹝
   replacement: 邑
 # 澀涩
