@@ -33,6 +33,14 @@ siyuan:
 		$(mb-xformer) mb-algebra/peizi-serial.yaml | \
 		$(mb-xformer) mb-algebra/common-post.yaml > table/siyuan.tsv
 
+jzf-siyuan:
+	cat table/jzf.tsv | \
+		$(mb-xformer) mb-algebra/common-pre.yaml | \
+		$(mb-xformer) mb-algebra/siyuan.yaml | \
+		$(mb-xformer) mb-algebra/common-serial.yaml | \
+		$(mb-xformer) mb-algebra/peizi-serial.yaml | \
+		$(mb-xformer) mb-algebra/common-post.yaml > table/jzf-siyuan.tsv
+
 huaiyuan:
 	cat $(init-mb) | \
 		$(mb-xformer) mb-algebra/common-pre.yaml | \
