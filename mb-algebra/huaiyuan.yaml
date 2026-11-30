@@ -1618,3 +1618,7 @@
   replacement: 囪
 - pattern: 〢
   replacement: 二
+- pattern: 【鳳】
+  replacement: 凡
+- pattern: 𠘨
+  replacement: 凡

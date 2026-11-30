@@ -119,6 +119,10 @@
   replacement: 堯
 - pattern: 风
   replacement: 風
+- pattern: 【鳳】
+  replacement: 凡
+- pattern: 𠘨
+  replacement: 風
 - pattern: 尓
   replacement: 尔
 - pattern: 专
