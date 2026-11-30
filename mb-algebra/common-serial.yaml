@@ -66,10 +66,8 @@
   replacement: 冖车
 - pattern: 采
   replacement: 爪木
-- pattern: 𣎆（(貝|贝)）
-  replacement: 贏
-- pattern: 𣎆
-  replacement: 贏
+- pattern: 四（(.)）
+  replacement: \1\1\1\1
 
 - pattern: 㕣
   replacement: 公
@@ -340,3 +338,7 @@
   replacement: 囊
 - pattern: 㓁
   replacement: 网
+- pattern: 𣎆（(貝|贝)）
+  replacement: 贏
+- pattern: 𣎆
+  replacement: 贏

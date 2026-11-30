@@ -12,7 +12,7 @@ mb-xformer=python mb-tool/mb_algebra.py --regex
 
 .PHONY: all clean
 
-all: xingyi siyuan huaiyuan
+all: xingyi siyuan huaiyuan jzf-siyuan
 
 xingyi: $(foreach std,$(char-standards),xingyi-$(std))
 
