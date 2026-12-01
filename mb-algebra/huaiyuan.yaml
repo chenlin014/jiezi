@@ -1622,3 +1622,5 @@
   replacement: 凡
 - pattern: 𠘨
   replacement: 凡
+- pattern: 〇
+  replacement: 口
